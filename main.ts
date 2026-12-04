@@ -1,10 +1,10 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// Bounty: u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac — Sorry About the API Bill
-// Gate: /output/entry.txt, UTF-8, 1..140 chars, at most 20 words, not only whitespace.
+// Bounty: u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707
+// Gate: /output/entry.txt, UTF-8, 1..280 chars, one line, not only whitespace.
 const line: string =
-  'Month\'s budget gone. Silver lining: the codebase is beautifully refactored, obsessively tested, and completely undocumented.';
+  'I typed out a real answer, then remembered vulnerability is a subscription I cancelled.';
 
 const outDir: string = '/output';
 mkdirSync(outDir, { recursive: true });
