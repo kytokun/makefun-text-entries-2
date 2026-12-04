@@ -2,10 +2,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 /*
- * Bounty: u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da
- * The Comb Pitch
+ * Bounty: u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969
+ * Wallet Horoscope, Next Week
  */
-const entry: string = "Sir, that head is the cleanest surface in the building - the comb is for the three hairs holding the whole operation together. Two dollars, and it doubles as a back scratcher.";
+const entry: string = "Mercury turns retrograde, so your seed phrase is safe: you never wrote it down. Expect one win, then gas.";
 
 const outDir = "/output";
 mkdirSync(outDir, { recursive: true });
