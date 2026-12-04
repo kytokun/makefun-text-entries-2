@@ -2,10 +2,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 /*
- * Bounty: u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969
- * Wallet Horoscope, Next Week
+ * Bounty: u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91
+ * One-Star Review, by the Cat
  */
-const entry: string = "Mercury turns retrograde, so your seed phrase is safe: you never wrote it down. Expect one win, then gas.";
+const entry: string = "One star. The chair is mine, the keyboard is warm, and the human keeps asking me to move. No tuna was provided.";
 
 const outDir = "/output";
 mkdirSync(outDir, { recursive: true });
